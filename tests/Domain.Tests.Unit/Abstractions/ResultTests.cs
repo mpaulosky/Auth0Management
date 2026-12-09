@@ -56,4 +56,20 @@ public class ResultTests
 
 		read.Should().Throw<InvalidOperationException>();
 	}
+
+	[Fact]
+	public void Failure_WithNullError_Throws()
+	{
+		Action create = () => Result.Failure(null!);
+
+		create.Should().Throw<ArgumentNullException>();
+	}
+
+	[Fact]
+	public void FailureOfT_WithNullError_Throws()
+	{
+		Action create = () => Result.Failure<int>(null!);
+
+		create.Should().Throw<ArgumentNullException>();
+	}
 }
