@@ -1,0 +1,18 @@
+## AC2 classes in compiled CSS
+min-h-screen: .min-h-screen{
+flex: .flex{
+flex-col: .flex-col{
+bg-slate-50: .bg-slate-50{
+text-slate-900: .text-slate-900{
+flex-1: .flex-1{
+p-6: .p-6{
+/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer theme{:root,:host{--font-sans:-apple-system, Bl
+## AC4 git-ignore
+.gitignore:71:src/UI/wwwroot/tailwind.css	src/UI/wwwroot/tailwind.css
+.gitignore:70:node_modules/	src/UI/node_modules
+tracked:
+src/UI/wwwroot/app.css
+src/UI/wwwroot/favicon.png
+status:
+?? docs/super-board/runs/issue-7-qa-v1/
