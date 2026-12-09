@@ -96,24 +96,27 @@ These are the interim rules, until the Workshop defines the full process.
 
 Every change starts from an issue. Create one in [the repository's issues](https://github.com/mpaulosky/Auth0Management/issues).
 
-- For a bug, add the `Bug` label and include the steps to reproduce it, what you expected, and what happened instead.
-- For an improvement, add the `Enhancement` label and describe the change and why it helps.
+- For a bug, add the `bug` label and include the steps to reproduce it, what you expected, and what happened instead.
+- For new work or an improvement, add the `feature` label and describe the change and why it helps.
 
 Screenshots help in both cases.
 
 ### Work on an issue
 
 1. Fork the repository, or clone it if you have write access.
-1. Create a branch named for the issue: `feature/{issue}-{slug}` for new work or `fix/{issue}-{slug}` for a bug fix,
-   for example `fix/42-role-list-paging`.
+1. Create a branch off `staging` named for the issue: `issue-{issue}-{slug}`, for example
+   `issue-42-role-list-paging`.
 1. Make the change, following the formatting rules in `.editorconfig`.
 1. Add tests for every behavior you add or change. We use xUnit v3, FluentAssertions, NSubstitute, bUnit and Playwright.
 
 ### Open a pull request
 
-1. Open a pull request from your branch to `main`, and link the issue it closes.
+1. Open a pull request from your branch to `staging`, and link the issue it closes. `staging` is promoted to `main`
+   by the project maintainer.
 1. A pull request without tests for its changes isn't merged.
-1. The project maintainer reviews and merges each pull request.
+1. Issues are worked from the [project board](https://github.com/users/mpaulosky/projects/7). Its automated reviewer
+   merges normal changes into `staging`; changes touching auth, money or destructive schema, and pull requests over 400
+   changed lines, wait for the project maintainer to review and merge.
 
 ### Write documentation
 
