@@ -22,5 +22,4 @@ Written by `/super-board lint` on 2026-12-09. Each `[ ]` is a halt gate for `sup
 
 ## 🙋 Human steps
 
-- #3: put the `code_scanning` rule back on ruleset `main-rules` (repo admin). The card parks in Blocked with 🙋 until
-  you do it and comment "done".
+- None.
