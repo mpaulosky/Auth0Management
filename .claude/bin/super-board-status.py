@@ -494,6 +494,64 @@ def render_kanban(
     return "\n".join(boxes)
 
 
+# ───────────────────────── workflow-wave lock ─────────────────────────
+# The workflow backend writes no manifest lines; its only liveness signal is
+# `.claude/super-board/inflight/workflow-wave.lock` (`SLUG=` / `STARTED=` lines).
+
+WAVE_LOCK_PATH = Path(".claude/super-board/inflight/workflow-wave.lock")
+
+
+def read_wave_lock(path: Path) -> dict[str, Any] | None:
+    """Return {slug, started, epoch} when the lock exists, else None."""
+    try:
+        text = path.read_text()
+    except OSError:
+        return None
+    fields = dict(line.split("=", 1) for line in text.splitlines() if "=" in line)
+    started = fields.get("STARTED", "").strip()
+    try:
+        epoch: int | None = int(
+            datetime.datetime.fromisoformat(started.replace("Z", "+00:00")).timestamp()
+        )
+    except ValueError:
+        epoch = None
+    return {"slug": fields.get("SLUG", "?").strip() or "?", "started": started, "epoch": epoch}
+
+
+def _wave_started(wave: dict[str, Any], now_epoch: int) -> str:
+    ago = f" ({max(now_epoch - wave['epoch'], 0) // 60}m ago)" if wave["epoch"] else ""
+    return f"{wave['started'] or '?'}{ago}"
+
+
+def render_workers_head(
+    wave: dict[str, Any] | None,
+    run_active: bool,
+    active: int,
+    max_workers: int,
+    bot_login: str,
+    wave_cards: list[int],
+    now_epoch: int,
+) -> list[str]:
+    """Header and empty-state lines of the Workers section (legacy lanes follow)."""
+    if wave is not None:
+        cards = ", ".join(f"#{n}" for n in wave_cards) or "none yet"
+        return [
+            f"▎Workers  (claim: {bot_login} · workflow wave)",
+            f"   workflow wave active: {wave['slug']} · started {_wave_started(wave, now_epoch)}",
+            f"   cards in flight: {cards}",
+        ]
+    if not run_active and active == 0:
+        return [f"▎Workers  (claim: {bot_login})", "   (no active run — `super-board run` to start)"]
+    out = [f"▎Workers  (claim: {bot_login} · {active}/{max_workers} active)"]
+    if active == 0:
+        out.append("   (idle)")
+    return out
+
+
+def render_wave_health(wave: dict[str, Any], now_epoch: int) -> str:
+    return f"   workflow wave running: {wave['slug']}    started: {_wave_started(wave, now_epoch)}"
+
+
 def main() -> int:
     config_slug = resolve_config_slug(sys.argv)
     if not valid_slug(config_slug):
@@ -663,30 +721,30 @@ def main() -> int:
     active = len(inflight)
     run_active = bool(last_tick) and not exited
 
-    if not run_active and active == 0:
-        print(f"▎Workers  (claim: {bot_login})")
-        print("   (no active run — `super-board run` to start)")
-    else:
-        print(f"▎Workers  (claim: {bot_login} · {active}/{max_workers} active)")
-        if active == 0:
-            print("   (idle)")
-        else:
-            for lane in sorted(inflight, key=LANE_ORDER.index):
-                v = inflight[lane]
-                glyph = LANE_GLYPH[lane]
-                role = LANE_ROLE[lane]
-                item = item_by_number(int(v["issue"]))
-                extras: list[str] = []
-                if item:
-                    extras = [
-                        l for l in item["labels"]
-                        if l.startswith("loop:") and not l.startswith("loop:in-")
-                    ]
-                extra = (" · " + ", ".join(extras)) if extras else ""
-                print(
-                    f"   {glyph} {role}  #{v['issue']}  attempt {attempt_str(item)} · "
-                    f"{worker_dur(v['ts'])}{extra}"
-                )
+    wave = read_wave_lock(WAVE_LOCK_PATH)
+    wave_cards = sorted(
+        it["number"] for lane in ("Building", "QA", "Review") for it in by_status[lane]
+    )
+    for line in render_workers_head(
+        wave, run_active, active, max_workers, bot_login, wave_cards, now_epoch
+    ):
+        print(line)
+    for lane in sorted(inflight, key=LANE_ORDER.index):
+        v = inflight[lane]
+        glyph = LANE_GLYPH[lane]
+        role = LANE_ROLE[lane]
+        item = item_by_number(int(v["issue"]))
+        extras: list[str] = []
+        if item:
+            extras = [
+                l for l in item["labels"]
+                if l.startswith("loop:") and not l.startswith("loop:in-")
+            ]
+        extra = (" · " + ", ".join(extras)) if extras else ""
+        print(
+            f"   {glyph} {role}  #{v['issue']}  attempt {attempt_str(item)} · "
+            f"{worker_dur(v['ts'])}{extra}"
+        )
 
     # ── block reasons ──
     print()
@@ -735,7 +793,9 @@ def main() -> int:
     # ── health ──
     print()
     print("▎Health")
-    if run_active:
+    if wave is not None:
+        print(render_wave_health(wave, now_epoch))
+    elif run_active:
         print(
             f"   last tick: {delta_ago(last_tick)}    run started: {delta_ago(start_hms)}"
             f"    workers: {active}/{max_workers}    worktrees cleaned: {reaped_count}"
