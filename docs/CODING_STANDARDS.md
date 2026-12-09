@@ -10,7 +10,7 @@ paths in the file's `paths:` header, and people read the same files, so there is
 | [architecture.md](../.claude/rules/architecture.md) | Vertical slices, project references, boundaries | `src/`, `tests/` |
 | [testing.md](../.claude/rules/testing.md) | Frameworks, naming, Arrange/Act/Assert, coverage | `tests/`, `factory/tests/` |
 
-Rules that apply everywhere, such as Auth0 and Management API security, are in [CLAUDE.md](../CLAUDE.md).
+Rules that apply everywhere, such as Auth0 and Management API security, are in [AGENTS.md](../AGENTS.md).
 `.editorconfig` is the source of truth for formatting and naming, and wins where a rules file disagrees with it.
 
 To change a standard, edit its rules file. Add a new file when an area doesn't fit an existing one, and give it a
