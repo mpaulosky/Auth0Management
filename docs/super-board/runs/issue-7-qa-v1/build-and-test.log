@@ -1,0 +1,43 @@
+  Determining projects to restore...
+  Restored <repo>/src/Domain/Domain.csproj (in 0.8 ms).
+  Restored <repo>/src/UI/UI.csproj (in 11 ms).
+  Restored <repo>/tests/Domain.Tests.Unit/Domain.Tests.Unit.csproj (in 40 ms).
+  Restored <repo>/tests/UI.Tests.Unit/UI.Tests.Unit.csproj (in 40 ms).
+  Domain -> <repo>/src/Domain/bin/Debug/net11.0/Domain.dll
+  Domain.Tests.Unit -> <repo>/tests/Domain.Tests.Unit/bin/Debug/net11.0/Domain.Tests.Unit.dll
+  
+  added 28 packages in 342ms
+  npm warn install-scripts 1 package had install scripts blocked because they are not covered by allowScripts:
+  npm warn install-scripts   @parcel/watcher@2.6.0 (install: node scripts/build-from-source.js)
+  npm warn install-scripts
+  npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+  npm notice run npx
+  npm notice run 'tailwindcss' -i Styles/app.css -o wwwroot/tailwind.css --minify
+  ≈ tailwindcss v4.3.5
+  
+  Done in 31ms
+  UI -> <repo>/src/UI/bin/Debug/net11.0/UI.dll
+  UI.Tests.Unit -> <repo>/tests/UI.Tests.Unit/bin/Debug/net11.0/UI.Tests.Unit.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.90
+Running tests from <repo>/tests/UI.Tests.Unit/bin/Debug/net11.0/UI.Tests.Unit.dll (net11.0|x64)
+Running tests from <repo>/tests/Domain.Tests.Unit/bin/Debug/net11.0/Domain.Tests.Unit.dll (net11.0|x64)
+<repo>/tests/Domain.Tests.Unit/bin/Debug/net11.0/Domain.Tests.Unit.dll (net11.0|x64) passed [+7/x0/?0] (441ms)
+<repo>/tests/UI.Tests.Unit/bin/Debug/net11.0/UI.Tests.Unit.dll (net11.0|x64) passed [+6/x0/?0] (606ms)
+
+Test run summary: Passed!
+  <repo>/tests/UI.Tests.Unit/bin/Debug/net11.0/UI.Tests.Unit.dll (net11.0|x64) passed [+6/x0/?0] (606ms)
+  <repo>/tests/Domain.Tests.Unit/bin/Debug/net11.0/Domain.Tests.Unit.dll (net11.0|x64) passed [+7/x0/?0] (441ms)
+
+  total: 13
+  failed: 0
+  succeeded: 13
+  skipped: 0
+  duration: 751ms
+  total: 14
+  failed: 0
+  succeeded: 14

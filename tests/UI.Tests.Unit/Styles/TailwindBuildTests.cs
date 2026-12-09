@@ -1,3 +1,5 @@
+using System.Diagnostics;
+
 using Bunit;
 
 using FluentAssertions;
@@ -27,6 +29,21 @@ public class TailwindBuildTests : BunitContext
 		string css = File.ReadAllText(Path.Combine(FindRepoRoot(), "src", "UI", "wwwroot", "tailwind.css"));
 
 		css.Should().Contain($".{_layoutUtilityClass}");
+	}
+
+	[Fact]
+	public void CompiledTailwindCss_IsGitIgnored()
+	{
+		ProcessStartInfo startInfo = new("git", "check-ignore --quiet src/UI/wwwroot/tailwind.css")
+		{
+			WorkingDirectory = FindRepoRoot(),
+			RedirectStandardError = true,
+		};
+
+		using Process git = Process.Start(startInfo)!;
+		git.WaitForExit();
+
+		git.ExitCode.Should().Be(0, "the compiled CSS is a build output and must not be committed");
 	}
 
 	private static string FindRepoRoot()
