@@ -1,0 +1,12 @@
+## delete + rebuild regenerates
+trashed 'src/UI/wwwroot/tailwind.css'
+  npm notice run 'tailwindcss' -i Styles/app.css -o wwwroot/tailwind.css --minify
+  ≈ tailwindcss v4.3.5
+Build succeeded.
+-rw-r--r-- 1 teqs teqs 4.5K Dec  9 13:08 src/UI/wwwroot/tailwind.css
+## publish includes tailwind css
+  UI -> <repo>/src/UI/bin/Release/net11.0/UI.dll
+  UI -> /tmp/issue7-pub/
+tailwind.css
+tailwind.css.br
+tailwind.css.gz
