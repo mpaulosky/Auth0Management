@@ -94,7 +94,7 @@ These are the interim rules, until the Workshop defines the full process.
 
 ### Create an issue
 
-Every change starts from an issue. Create one in [the repository's issues](https://github.com/mpaulosky/Auth0-Management/issues).
+Every change starts from an issue. Create one in [the repository's issues](https://github.com/mpaulosky/Auth0Management/issues).
 
 - For a bug, add the `Bug` label and include the steps to reproduce it, what you expected, and what happened instead.
 - For an improvement, add the `Enhancement` label and describe the change and why it helps.

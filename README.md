@@ -1,4 +1,4 @@
-# Auth0Managment
+# Auth0Management
 
 A Blazor Server App to Manage My Auth0 users Roles and information.
 
@@ -11,7 +11,7 @@ A Blazor Server App to Manage My Auth0 users Roles and information.
 [![Codecov](https://img.shields.io/codecov/c/github/mpaulosky/Auth0Management?logo=codecov)](https://codecov.io/gh/mpaulosky/Auth0Management)
 [![Latest release](https://img.shields.io/github/v/release/mpaulosky/Auth0Management)](https://github.com/mpaulosky/Auth0Management/releases/latest)
 [![License](https://img.shields.io/github/license/mpaulosky/Auth0Management)](https://github.com/mpaulosky/Auth0Management/blob/main/LICENSE)
-[![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet)](https://dotnet.microsoft.com/download/dotnet/10.0)
+[![.NET 11](https://img.shields.io/badge/.NET-11-512BD4?logo=dotnet)](https://dotnet.microsoft.com/download/dotnet/11.0)
 
 [![Open issues](https://img.shields.io/github/issues/mpaulosky/Auth0Management)](https://github.com/mpaulosky/Auth0Management/issues)
 [![Closed issues](https://img.shields.io/github/issues-closed/mpaulosky/Auth0Management)](https://github.com/mpaulosky/Auth0Management/issues?q=is%3Aissue+is%3Aclosed)
