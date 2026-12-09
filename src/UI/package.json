@@ -1,0 +1,9 @@
+{
+	"name": "auth0management-ui",
+	"private": true,
+	"description": "Tailwind CSS v4 build for the UI project. dotnet build runs it; see UI.csproj.",
+	"devDependencies": {
+		"@tailwindcss/cli": "4.3.5",
+		"tailwindcss": "4.3.5"
+	}
+}
