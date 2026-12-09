@@ -1,0 +1,5 @@
+failed AppHost.Tests.Integration.UiHealthTests.AppHost_StartsUi_AndUiHealthEndpointReturnsOk (13s 801ms)
+  Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.NotFound {value: 404}.
+/home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/AppHost.Tests.Integration/bin/Debug/net11.0/AppHost.Tests.Integration.dll (net11.0|x64) failed with 1 error(s) [+0/x1/?0] (14s 429ms)
+  failed: 1
+Test run completed with non-success exit code: 2. At least one test failed. See: https://aka.ms/testingplatform/exitcodes

@@ -7,6 +7,10 @@
 		<BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
 	</PropertyGroup>
 
+	<ItemGroup>
+		<ProjectReference Include="..\ServiceDefaults\ServiceDefaults.csproj" />
+	</ItemGroup>
+
 	<!-- Tailwind CSS v4: Styles/app.css compiles to wwwroot/tailwind.css (git-ignored) on every build. Needs Node.js + npm. -->
 	<PropertyGroup>
 		<TailwindInput>Styles/app.css</TailwindInput>
