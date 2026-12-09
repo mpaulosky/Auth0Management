@@ -1,0 +1,113 @@
+  Determining projects to restore...
+  Restored /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/Domain/Domain.csproj (in 0.6 ms).
+  Restored /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/ServiceDefaults/ServiceDefaults.csproj (in 42 ms).
+  Restored /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/UI/UI.csproj (in 45 ms).
+  Restored /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/Domain.Tests.Unit/Domain.Tests.Unit.csproj (in 48 ms).
+  Restored /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/UI.Tests.Unit/UI.Tests.Unit.csproj (in 50 ms).
+  Restored /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/AppHost/AppHost.csproj (in 65 ms).
+  Restored /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/AppHost.Tests.Integration/AppHost.Tests.Integration.csproj (in 67 ms).
+  AppHost -> /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/AppHost/bin/Debug/net11.0/AppHost.dll
+  Domain -> /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/Domain/bin/Debug/net11.0/Domain.dll
+  ServiceDefaults -> /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/ServiceDefaults/bin/Debug/net11.0/ServiceDefaults.dll
+  
+  added 28 packages in 407ms
+  npm warn install-scripts 1 package had install scripts blocked because they are not covered by allowScripts:
+  npm warn install-scripts   @parcel/watcher@2.6.0 (install: node scripts/build-from-source.js)
+  npm warn install-scripts
+  npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+  AppHost.Tests.Integration -> /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/AppHost.Tests.Integration/bin/Debug/net11.0/AppHost.Tests.Integration.dll
+  Domain.Tests.Unit -> /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/Domain.Tests.Unit/bin/Debug/net11.0/Domain.Tests.Unit.dll
+  npm notice run npx
+  npm notice run 'tailwindcss' -i Styles/app.css -o wwwroot/tailwind.css --minify
+  ≈ tailwindcss v4.3.5
+  
+  Done in 32ms
+  UI -> /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/UI/bin/Debug/net11.0/UI.dll
+  UI.Tests.Unit -> /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/UI.Tests.Unit/bin/Debug/net11.0/UI.Tests.Unit.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.38
+Running tests from /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/Domain.Tests.Unit/bin/Debug/net11.0/Domain.Tests.Unit.dll (net11.0|x64)
+Running tests from /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/UI.Tests.Unit/bin/Debug/net11.0/UI.Tests.Unit.dll (net11.0|x64)
+Running tests from /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/AppHost.Tests.Integration/bin/Debug/net11.0/AppHost.Tests.Integration.dll (net11.0|x64)
+info: Aspire.Hosting.DistributedApplication[0]
+      Aspire AppHost version: 17.0.1+81f56a6b6c58135826723e0e84426b2c42efcfe6
+info: Aspire.Hosting.DistributedApplication[0]
+      Distributed application starting.
+info: Aspire.Hosting.DistributedApplication[0]
+      Application host directory is: /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/AppHost
+/home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/Domain.Tests.Unit/bin/Debug/net11.0/Domain.Tests.Unit.dll (net11.0|x64) passed [+7/x0/?0] (483ms)
+/home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/UI.Tests.Unit/bin/Debug/net11.0/UI.Tests.Unit.dll (net11.0|x64) passed [+7/x0/?0] (721ms)
+info: AppHost.Resources.__dotnet-project-build[0]
+      1: 2026-12-09T21:22:32.0070000Z [sys] Starting process...: Cmd = /home/teqs/.local/share/dotnetup/dotnet/dotnet, Args = ["build", "/home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/AppHost/obj/.aspire/build/projects.11db28376aa8.proj", "-mt", "--configuration", "Debug"], WorkingDirectory = /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa
+info: AppHost.Resources.__dotnet-project-build[0]
+      2: 2026-12-09T21:22:32.2300000Z   Determining projects to restore...
+info: AppHost.Resources.__dotnet-project-build[0]
+      3: 2026-12-09T21:22:32.2660000Z   All projects are up-to-date for restore.
+info: AppHost.Resources.__dotnet-project-build[0]
+      4: 2026-12-09T21:22:32.3470000Z   ServiceDefaults -> /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/ServiceDefaults/bin/Debug/net11.0/ServiceDefaults.dll
+info: AppHost.Resources.__dotnet-project-build[0]
+      5: 2026-12-09T21:22:32.3980000Z   UI -> /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/UI/bin/Debug/net11.0/UI.dll
+info: AppHost.Resources.__dotnet-project-build[0]
+      6: 2026-12-09T21:22:32.3980000Z 
+info: AppHost.Resources.__dotnet-project-build[0]
+      7: 2026-12-09T21:22:32.3980000Z Build succeeded.
+info: AppHost.Resources.__dotnet-project-build[0]
+      8: 2026-12-09T21:22:32.3980000Z     0 Warning(s)
+info: AppHost.Resources.__dotnet-project-build[0]
+      9: 2026-12-09T21:22:32.3980000Z     0 Error(s)
+info: AppHost.Resources.__dotnet-project-build[0]
+      10: 2026-12-09T21:22:32.3980000Z 
+info: AppHost.Resources.__dotnet-project-build[0]
+      11: 2026-12-09T21:22:32.3980000Z Time Elapsed 00:00:00.21
+info: AppHost.Resources.ui[0]
+      1: 2026-12-09T21:22:32.5344684Z Waiting for resource '__dotnet-project-build' to complete.
+info: AppHost.Resources.ui[0]
+      2: 2026-12-09T21:22:32.5354300Z Finished waiting for resource '__dotnet-project-build'.
+info: Aspire.Hosting.DistributedApplication[0]
+      Distributed application started. Press Ctrl+C to shut down.
+info: AppHost.Resources.ui[0]
+      3: 2026-12-09T21:22:32.7740000Z [sys] Starting process...: Cmd = /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/UI/bin/Debug/net11.0/UI, Args = [], WorkingDirectory = /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/UI
+info: System.Net.Http.HttpClient.Default.LogicalHandler[100]
+      Start processing HTTP request GET http://localhost:34351/health
+info: System.Net.Http.HttpClient.Default.ClientHandler[100]
+      Sending HTTP request GET http://localhost:34351/health
+info: AppHost.Resources.ui[0]
+      4: 2026-12-09T21:22:33.1370000Z \u001B[40m\u001B[32minfo\u001B[39m\u001B[22m\u001B[49m: Microsoft.Hosting.Lifetime[14]
+info: AppHost.Resources.ui[0]
+      5: 2026-12-09T21:22:33.1370000Z       Now listening on: https://localhost:18785
+info: AppHost.Resources.ui[0]
+      6: 2026-12-09T21:22:33.1400000Z \u001B[40m\u001B[32minfo\u001B[39m\u001B[22m\u001B[49m: Microsoft.Hosting.Lifetime[14]
+info: AppHost.Resources.ui[0]
+      7: 2026-12-09T21:22:33.1400000Z       Now listening on: http://localhost:18784
+info: AppHost.Resources.ui[0]
+      8: 2026-12-09T21:22:33.1410000Z \u001B[40m\u001B[32minfo\u001B[39m\u001B[22m\u001B[49m: Microsoft.Hosting.Lifetime[0]
+info: AppHost.Resources.ui[0]
+      9: 2026-12-09T21:22:33.1410000Z       Application started. Press Ctrl+C to shut down.
+info: AppHost.Resources.ui[0]
+      10: 2026-12-09T21:22:33.1420000Z \u001B[40m\u001B[32minfo\u001B[39m\u001B[22m\u001B[49m: Microsoft.Hosting.Lifetime[0]
+info: AppHost.Resources.ui[0]
+      11: 2026-12-09T21:22:33.1420000Z       Hosting environment: Development
+info: AppHost.Resources.ui[0]
+      12: 2026-12-09T21:22:33.1420000Z \u001B[40m\u001B[32minfo\u001B[39m\u001B[22m\u001B[49m: Microsoft.Hosting.Lifetime[0]
+info: AppHost.Resources.ui[0]
+      13: 2026-12-09T21:22:33.1420000Z       Content root path: /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/src/UI
+info: System.Net.Http.HttpClient.Default.ClientHandler[101]
+      Received HTTP response headers after 571.7875ms - 200
+info: System.Net.Http.HttpClient.Default.LogicalHandler[101]
+      End processing HTTP request after 579.8724ms - 200
+/home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/AppHost.Tests.Integration/bin/Debug/net11.0/AppHost.Tests.Integration.dll (net11.0|x64) passed [+1/x0/?0] (12s 010ms)
+
+Test run summary: Passed!
+  /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/Domain.Tests.Unit/bin/Debug/net11.0/Domain.Tests.Unit.dll (net11.0|x64) passed [+7/x0/?0] (483ms)
+  /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/UI.Tests.Unit/bin/Debug/net11.0/UI.Tests.Unit.dll (net11.0|x64) passed [+7/x0/?0] (721ms)
+  /home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/AppHost.Tests.Integration/bin/Debug/net11.0/AppHost.Tests.Integration.dll (net11.0|x64) passed [+1/x0/?0] (12s 010ms)
+
+  total: 15
+  failed: 0
+  succeeded: 15
+  skipped: 0
+  duration: 12s 156ms
