@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "description": "Auth0Management build pipeline",
+  "project": { "owner": "mpaulosky", "title": "Auth0Management board", "number": 7 },
+  "worker_backend": "workflow",
+  "model_tier": "medium",
+  "codex": { "model": null },
+  "target": { "type": "repo", "url": null },
+  "repo": { "path": ".", "remote": "https://github.com/mpaulosky/Auth0Management" },
+  "base_branch": "staging",
+  "timezone": "America/Los_Angeles",
+  "columns": ["Backlog", "Ready", "Building", "QA", "Review", "Blocked", "Done"],
+  "labels": ["qa", "bug", "feature"],
+  "paths": {
+    "project_md": "docs/super-board/PROJECT.md",
+    "pre_flight_md": "docs/super-board/pre-flight.md",
+    "runs_dir": "docs/super-board/runs"
+  },
+  "human_approves_merge": false,
+  "merge_policy": {
+    "default": "auto",
+    "auto_max_lines": 400,
+    "always_human": {
+      "money": { "labels": ["money", "payments", "billing", "pricing"],
+                 "paths": ["**/billing/**", "**/payments/**", "**/stripe/**", "**/checkout/**"],
+                 "keywords": ["stripe.", "payment_intent", "price_id", "invoice.create"] },
+      "auth": { "labels": ["auth", "security"],
+                "paths": ["**/auth/**", "**/authz/**", "**/permissions/**"],
+                "keywords": ["jwt.sign", "bcrypt", "password_hash", "service_role"] },
+      "schema": { "labels": ["schema", "destructive"],
+                  "paths": [],
+                  "keywords": ["drop table", "drop column", "truncate table", "rename column", "drop schema"] }
+    },
+    "allow_auto_on_production": false
+  },
+  "migrations": {
+    "globs": ["**/Migrations/**", "**/migrations/*.sql"],
+    "allowed_envs": ["test", "staging"],
+    "target_env": "staging",
+    "commands": {},
+    "checks": {},
+    "human_steps": []
+  },
+  "no_progress_cycles": 6,
+  "max_dispatches": 0,
+  "truth_gate": "non-trivial",
+  "truth_threshold": 70,
+  "usage_pause_pct": 95,
+  "usage_fallback": "none",
+  "verify_commands": [
+    "if ls *.slnx *.sln >/dev/null 2>&1; then dotnet restore && dotnet build --no-restore && dotnet test --no-build; else echo 'no solution yet — nothing to build'; fi"
+  ],
+  "max_workers": 0,
+  "rebuild_cap": 2,
+  "block_rate_alert_pct": 30,
+  "collect": {
+    "sources": ["github", "prs", "architecture"],
+    "window_days": 14,
+    "prs": { "max_prs": 200 },
+    "architecture": { "max_findings": 5 },
+    "custom": []
+  },
+  "notifications": { "channel": "session", "chat_id": null, "bot_identity": "mpaulosky" }
+}
