@@ -5,9 +5,10 @@ Users and Roles of one Auth0 Tenant.
 
 ## Current state
 
-Repo is a skeleton. `src/` and `tests/` empty. Planned, not yet created: the solution, `CONTEXT.md`, `factory/`,
-`Directory.Packages.props`, `.claude/rules/`. Create them at the paths `docs/CONTRIBUTING.md` names; update this
-section as they land.
+Early skeleton. Landed: `Auth0Management.slnx`, `Directory.Packages.props`, `NuGet.config`, `src/Domain`
+(`Result`, `Result<T>`, `ResultError`) and `tests/Domain.Tests.Unit`. Planned, not yet created: `CONTEXT.md`,
+`factory/`, `.claude/rules/`, the UI and Aspire projects. Create them at the paths `docs/CONTRIBUTING.md` names;
+update this section as they land.
 
 ## Commands
 
