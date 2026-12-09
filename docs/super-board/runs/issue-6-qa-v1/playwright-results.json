@@ -1,0 +1,47 @@
+[
+  {
+    "viewport": "desktop",
+    "path": "/",
+    "status": 200,
+    "h1": "Auth0 Management",
+    "nav": 1,
+    "reconnectModal": 1,
+    "blazorWebSocket": true,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  {
+    "viewport": "desktop",
+    "path": "/does-not-exist",
+    "status": 404,
+    "h1": "Not Found",
+    "nav": 1
+  },
+  {
+    "viewport": "desktop",
+    "path": "/Error",
+    "status": 200,
+    "h1": "Error."
+  },
+  {
+    "viewport": "tablet",
+    "path": "/",
+    "status": 200,
+    "h1": "Auth0 Management",
+    "nav": 1,
+    "reconnectModal": 1,
+    "blazorWebSocket": true,
+    "consoleErrors": []
+  },
+  {
+    "viewport": "mobile",
+    "path": "/",
+    "status": 200,
+    "h1": "Auth0 Management",
+    "nav": 1,
+    "reconnectModal": 1,
+    "blazorWebSocket": true,
+    "consoleErrors": []
+  }
+]

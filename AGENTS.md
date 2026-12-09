@@ -6,9 +6,10 @@ Users and Roles of one Auth0 Tenant.
 ## Current state
 
 Early skeleton. Landed: `Auth0Management.slnx`, `Directory.Packages.props`, `NuGet.config`, `src/Domain`
-(`Result`, `Result<T>`, `ResultError`) and `tests/Domain.Tests.Unit`. Planned, not yet created: `CONTEXT.md`,
-`factory/`, `.claude/rules/`, the UI and Aspire projects. Create them at the paths `docs/CONTRIBUTING.md` names;
-update this section as they land.
+(`Result`, `Result<T>`, `ResultError`), `tests/Domain.Tests.Unit`, the `src/UI` app shell (interactive server
+render mode, no Auth0 yet) and `tests/UI.Tests.Unit` (bUnit). Planned, not yet created: `CONTEXT.md`, `factory/`,
+`.claude/rules/`, Tailwind, the Aspire projects. Create them at the paths `docs/CONTRIBUTING.md` names; update this
+section as they land.
 
 ## Commands
 
