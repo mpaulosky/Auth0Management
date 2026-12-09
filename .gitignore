@@ -19,6 +19,8 @@ x86/
 [Aa][Rr][Mm]64/
 bld/
 [Bb]in/
+!.claude/bin/
+__pycache__/
 [Oo]bj/
 [Ll]og/
 [Ll]ogs/
