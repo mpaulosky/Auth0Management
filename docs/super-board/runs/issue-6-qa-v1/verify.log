@@ -1,0 +1,26 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Domain -> src/Domain/bin/Debug/net11.0/Domain.dll
+  Domain.Tests.Unit -> tests/Domain.Tests.Unit/bin/Debug/net11.0/Domain.Tests.Unit.dll
+  UI -> src/UI/bin/Debug/net11.0/UI.dll
+  UI.Tests.Unit -> tests/UI.Tests.Unit/bin/Debug/net11.0/UI.Tests.Unit.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.91
+Running tests from tests/UI.Tests.Unit/bin/Debug/net11.0/UI.Tests.Unit.dll (net11.0|x64)
+Running tests from tests/Domain.Tests.Unit/bin/Debug/net11.0/Domain.Tests.Unit.dll (net11.0|x64)
+tests/Domain.Tests.Unit/bin/Debug/net11.0/Domain.Tests.Unit.dll (net11.0|x64) passed [+7/x0/?0] (462ms)
+tests/UI.Tests.Unit/bin/Debug/net11.0/UI.Tests.Unit.dll (net11.0|x64) passed [+4/x0/?0] (688ms)
+
+Test run summary: Passed!
+  tests/Domain.Tests.Unit/bin/Debug/net11.0/Domain.Tests.Unit.dll (net11.0|x64) passed [+7/x0/?0] (462ms)
+  tests/UI.Tests.Unit/bin/Debug/net11.0/UI.Tests.Unit.dll (net11.0|x64) passed [+4/x0/?0] (688ms)
+
+  total: 11
+  failed: 0
+  succeeded: 11
+  skipped: 0
+  duration: 821ms

@@ -1,0 +1,9 @@
+Project(s)
+----------
+src/AppHost/AppHost.csproj
+src/Domain/Domain.csproj
+src/ServiceDefaults/ServiceDefaults.csproj
+src/UI/UI.csproj
+tests/AppHost.Tests.Integration/AppHost.Tests.Integration.csproj
+tests/Domain.Tests.Unit/Domain.Tests.Unit.csproj
+tests/UI.Tests.Unit/UI.Tests.Unit.csproj

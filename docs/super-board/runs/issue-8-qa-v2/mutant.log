@@ -1,0 +1,9 @@
+# mutant: app.MapDefaultEndpoints() commented out in src/UI/Program.cs at 1b99db2
+      7: 2026-12-09T21:22:49.7230000Z Build succeeded.
+      Received HTTP response headers after 748.5436ms - 404
+      End processing HTTP request after 757.3093ms - 404
+failed AppHost.Tests.Integration.UiHealthTests.AppHost_StartsUi_AndUiHealthEndpointReturnsOk (13s 769ms)
+  Expected response.StatusCode to be HttpStatusCode.OK {value: 200}, but found HttpStatusCode.NotFound {value: 404}.
+/home/teqs/github/Auth0Management/.claude/worktrees/issue-8-qa/tests/AppHost.Tests.Integration/bin/Debug/net11.0/AppHost.Tests.Integration.dll (net11.0|x64) failed with 1 error(s) [+0/x1/?0] (14s 166ms)
+  total: 1
+  failed: 1
