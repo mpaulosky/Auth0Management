@@ -65,3 +65,7 @@ nunit-*.xml
 .claude/super-board/migrations/
 .claude/super-board/upgrade.json
 .claude/settings.json.bak-*
+
+# Tailwind CSS (built by dotnet build from src/UI/Styles/)
+node_modules/
+src/UI/wwwroot/tailwind.css

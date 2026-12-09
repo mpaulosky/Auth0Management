@@ -3,7 +3,6 @@
 A Blazor Server App to Manage My Auth0 users Roles and information.
 
 [![Build and Test Suite](https://github.com/mpaulosky/Auth0Management/actions/workflows/ci.yml/badge.svg)](https://github.com/mpaulosky/Auth0Management/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/mpaulosky/Auth0Management/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/mpaulosky/Auth0Management/actions/workflows/codeql-analysis.yml)
 [![.NET code metrics](https://github.com/mpaulosky/Auth0Management/actions/workflows/code-metrics.yml/badge.svg)](https://github.com/mpaulosky/Auth0Management/actions/workflows/code-metrics.yml)
 [![Lint Markdown](https://github.com/mpaulosky/Auth0Management/actions/workflows/lint-markdown.yml/badge.svg)](https://github.com/mpaulosky/Auth0Management/actions/workflows/lint-markdown.yml)
 [![Lint YAML](https://github.com/mpaulosky/Auth0Management/actions/workflows/lint-yaml.yml/badge.svg)](https://github.com/mpaulosky/Auth0Management/actions/workflows/lint-yaml.yml)
